@@ -53,3 +53,43 @@ Es una ferviente luchadora de los derechos humanos, y sobre todo del estatus de 
 
 **Obras:**
 
+**1998** Por amor a Biafra. (For love of Biafra, drama)
+
+**1998** Decisions (poesía)
+
+**2001** Tú en América. (You in America )
+
+**2003** La flor purpura. (Purple Hibiscus) 
+
+**2006** Medio sol Amarillo. (Half of a Yellow Sun). 
+
+**2009** The Thing Around Your Neck. (Algo alrededor de tu cuello).
+
+**2009** Un mundo: una antología global de cuentos. (One World A 
+
+\    Global).
+
+**2013** Americanah.
+
+**2015** Todos deberíamos ser feministas. (We should all be feminist).
+
+**2015** Imitation. A Vintage Short.
+
+**2016** El escalofrío. (The  Shivering).
+
+**2016** Los arreglos: una obra de ficción. (The Arrangements: A Work of     
+
+\    Fiction.
+
+**2017** Querida Ijeawele.  Cómo educar en el feminismo. (Dear Ijeawele, 
+
+\    or a Feminist Manifesto in Fifteen Suggestions)
+
+**2018** El peligro de la historia única.
+
+**2021** Sin medir distancias.
+
+**2021** Sobre el duelo.
+
+**2025** Unos cuantos sueños. (Dream Count
+
