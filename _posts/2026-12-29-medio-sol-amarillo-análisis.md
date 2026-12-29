@@ -11,7 +11,7 @@ date: 2026-12-29T12:43:00.000-04:00
 
 {:width="300" style="float: left"}
 
-<center>**Lo que descubrimos de la historia nigeriana al leer** 
+<center>**Lo que descubrimos de la historia nigeriana al leer**<center/>
 
 ***Medio sol amarillo.***
 
