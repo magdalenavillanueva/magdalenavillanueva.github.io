@@ -31,5 +31,13 @@ Medio sol amarillo es la descripción de una bandera de un país que solo existi
 
 La historia inicia con la llegada de Ugwu, un niño igbo, a la casa del prof. Odenigbo de la Universidad de  Nsukka a través de su visión nos cuenta las conversaciones, discusiones, reflexiones que hacían en la casa junto a sus compañeros universitarios. Los  temas versaban de literatura, ideología, la realidad política.
 
-Olanna y Odenigbo empiezan una vida en pareja, aunque Ugwu era su sirviente entablan una relación de familia donde el trato hacia él era diferente al que les profesaban a los sirvientes de los demás profesores: los cuales no tenían cama propia, dormían en el suelo y se les ordenaba que hacer y no les prestaban sus libros. En el camino que les toca vivir juntos se preocupan unos por los otros y estaban pendientes de las necesidades.
+Olanna y Odenigbo empiezan una vida en pareja, aunque Ugwu era su sirviente entablan una relación de familia donde el trato hacia él era diferente al que les profesaban a los sirvientes de los demás profesores: los cuales no tenían cama propia, dormían en el suelo y se les ordenaba que hacer y no les prestaban sus libros. En el camino que les toca vivir juntos se preocupan unos por los otros y estaban pendientes de las necesidades grupales.
+
+**Hipertexto**
+
+*El mundo guardó silencio cuando morimos*, es la novela escrita por uno de los personajes de la novela y que va dando reflexiones de lo vivido.
+
+“Hipertexto es sin duda una palabra de moda. Y lo es no porque haya aparecido por Internet. Anda entre nosotros desde los años cuarenta del siglo XX, sólo que se ha impuesto definitivamente asociada al universo virtual desde mediados de los sesenta. Es decir, la implantación y desarrollo de la red de redes la ha sustanciado desde inicio de los noventa y le ha otorgado pleno sentido a su significado. Sobre todo por esas características que nos permite conectar o vincular un texto base con otros que le son colaterales, anteriores o posteriores, mas no necesariamente secuenciales.” Luis Barrera Linares. Los cuentos de un novelista o el hipertexto de Liendo. En: Liendo, E. *Contraespejismo*. Caracas: Alfaragua. 2008.
+
+<center>Libro 1.- <center/>
 
