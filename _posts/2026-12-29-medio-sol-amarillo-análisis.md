@@ -7,9 +7,12 @@ date: 2026-12-29T12:43:00.000-04:00
 ---
 ![](/assets/img/banner-de-medio-sol-amarillo.png)
 
-![](/assets/img/ficha-tecnica-de-medio-sol-amarillo.png){:width="200" style="float: left"}
+![](/assets/img/ficha-tecnica-de-medio-sol-amarillo.png)
+
+{:width="200" style="float: left"}
 
 ### <center>Lo que descubrimos de la historia nigeriana al leer<center/>
+
 <center>Medio sol amarillo.<center/>
 <center>La intertextualidad/hipertexto presente en la novela.<center/>
 
@@ -38,4 +41,66 @@ Olanna y Odenigbo empiezan una vida en pareja, aunque Ugwu era su sirviente enta
 ![](/assets/img/libro1-hasta-el-6-de-nigeria.png)
 
 ![](/assets/img/libro-7-de-medio-sol-amarillo.jpg)
+
+<center>Libro 8.<center/>
+
+            <center>“Para el señor, amigo mío”<center/> 
+
+            
+
+ALGUNOS PARTICULARIDADES Y REFLEXIONES DE LA REALIDAD QUE SE EXTRAE DE LA NOVELA
+
+ 
+
+\-        Hay una crítica mordaz hacia el gobierno y la injerencia extranjera, como a la Commonwealth.
+
+\-        Expatriados blancos que alentaban a matar a los igbos.
+
+\-        Una realidad que presenta la obra es que el vecino es capaz de matar a su otro vecino aunque se conozcan de siempre.
+
+\-        Había un cartel: Prohibida la entrada a los niños y los africanos.
+
+\-        Muchos imitaban el acento inglés, un afectado acento blanco que las personas incultas intentaban adoptar.
+
+\-        Era un feudo musulmán. 
+
+\-        Crítica al gobierno y la injerencia extranjera. 
+
+\-        Crítica Commonwealth 
+
+\-        Enfrentamiento con musulmanes/el Sardauna, líder musulmán prohibió a los niños igbo ir a las escuelas.
+
+\-        Biafra, se inicia el golpe de estado. Comandante Nzeogwu p. 167 el gobierno cede el poder a los militares. Genocidio hacia los habitantes del norte.
+
+Lucha de Biafra por independizarse de Nigeria. Guerra civil.
+
+“cuestiona el colonialismo, las alianzas étnicas y la responsabilidad moral de un conflicto apoyado por las potencias mundiales”
+
+\-        Crítica a los políticos y a la visión que tenían  las mujeres universitarias sobre el matrimonio:  “Solo las mujeres cultas… se nos pasa el arroz’’.
+
+\-        Clase alta ignorante
+
+\-        Nigeria, colonia inglesa hasta 1960, se discutía la necesidad de convertirse en república y dejar de reconocer a la reina Isabel como jefe de estado.
+
+\-        La novela no busca reivindicarse ante Europa busca contar quienes son ellos
+
+\-        La sensación de fracaso dentro de la población.
+
+\-        En la reunión de blancos/expatriados criticaban la política tribal de Nigeria y consideraban que no estaban preparados para gobernar su país.
+
+\-        El inicio del golpe de estado fue sangriento, lleno de salvajismo, trenes llenos de refugiados, mutilados, hambrientos.
+
+\-        Los musulmanes hostigaban a los que iban vestidos a lo occidental para ellos era voluntad de Alá.
+
+\-        La limpieza étnica que fue el resultado de la guerra con la anuencia de los países europeos.
+
+\-        “El hambre fue el asesino, intencionado por el gobierno. Costo emocional”.
+
+\-        El menosprecio del africano hacia sí mismo en cierto modo fue fomentado por la Europa blanca intervencionista.
+
+\-        Lo que se decía a los extranjeros fuera de Biafra … que Nigeria no estaba bombardeando a civiles, que la hambruna se exageraba, que todo estaba tan bien como podía estar en situación de guerra.
+
+\-        De los igbos se decía que “…eran cerrados en sus clanes, son engreídos y monopolizan los mercados, pocos civilizados.
+
+\-        Todo el mundo odia a alguien, pero la diferencia radica en el control. …la civilización enseña a controlarse.
 
