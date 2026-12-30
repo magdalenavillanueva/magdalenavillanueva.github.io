@@ -42,6 +42,7 @@ Olanna y Odenigbo empiezan una vida en pareja, aunque Ugwu era su sirviente enta
 
 ![](/assets/img/libro-7-de-medio-sol-amarillo.jpg)
 
+
 <center>Libro 8.<center/>
 
             <center>“Para el señor, amigo mío”<center/> 
