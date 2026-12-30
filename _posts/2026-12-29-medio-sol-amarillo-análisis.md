@@ -13,7 +13,7 @@ date: 2026-12-29T12:43:00.000-04:00
 
 ### <center>Lo que descubrimos de la historia nigeriana al leer<center/>
 
-<center>Medio sol amarillo.<center/>
+### <center>Medio sol amarillo.<center/>
 <center>La intertextualidad/hipertexto presente en la novela.<center/>
 
 Los países africanos colonizados por Europa al lograr la seudo libertad tuvieron un margen de mando,  gobierno y fuerza militar oriunda de su gente, pero siempre bajo la tutela de fuerzas extranjeras. Las ambiciones políticas cuando no son bien encauzadas e involucran a todo un pueblo en la búsqueda del bienestar común, siempre se convierte en un caos, y más si hay potencias involucradas.
@@ -46,11 +46,7 @@ Olanna y Odenigbo empiezan una vida en pareja, aunque Ugwu era su sirviente enta
 
             <center>“Para el señor, amigo mío”<center/> 
 
-            
-
 ALGUNOS PARTICULARIDADES Y REFLEXIONES DE LA REALIDAD QUE SE EXTRAE DE LA NOVELA
-
- 
 
 \-        Hay una crítica mordaz hacia el gobierno y la injerencia extranjera, como a la Commonwealth.
 
