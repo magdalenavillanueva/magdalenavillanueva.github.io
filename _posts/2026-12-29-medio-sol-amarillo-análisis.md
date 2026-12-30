@@ -39,5 +39,5 @@ Olanna y Odenigbo empiezan una vida en pareja, aunque Ugwu era su sirviente enta
 
 “Hipertexto es sin duda una palabra de moda. Y lo es no porque haya aparecido por Internet. Anda entre nosotros desde los años cuarenta del siglo XX, sólo que se ha impuesto definitivamente asociada al universo virtual desde mediados de los sesenta. Es decir, la implantación y desarrollo de la red de redes la ha sustanciado desde inicio de los noventa y le ha otorgado pleno sentido a su significado. Sobre todo por esas características que nos permite conectar o vincular un texto base con otros que le son colaterales, anteriores o posteriores, mas no necesariamente secuenciales.” Luis Barrera Linares. Los cuentos de un novelista o el hipertexto de Liendo. En: Liendo, E. *Contraespejismo*. Caracas: Alfaragua. 2008.
 
-<center>Libro 1.- <center/>
+![](/assets/img/libro1-hasta-el-6-de-nigeria.png)
 
