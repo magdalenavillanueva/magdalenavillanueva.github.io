@@ -10,8 +10,8 @@ date: 2026-12-29T12:43:00.000-04:00
 ![](/assets/img/ficha-tecnica-de-medio-sol-amarillo.png){:width="200" style="float: left"}
 
 ### <center>Lo que descubrimos de la historia nigeriana al leer<center/>
-Medio sol amarillo.
-La intertextualidad/hipertexto presente en la novela.<center/>
+<center>Medio sol amarillo.<center/>
+<center>La intertextualidad/hipertexto presente en la novela.<center/>
 
 Los países africanos colonizados por Europa al lograr la seudo libertad tuvieron un margen de mando,  gobierno y fuerza militar oriunda de su gente, pero siempre bajo la tutela de fuerzas extranjeras. Las ambiciones políticas cuando no son bien encauzadas e involucran a todo un pueblo en la búsqueda del bienestar común, siempre se convierte en un caos, y más si hay potencias involucradas.
 
