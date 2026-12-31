@@ -37,7 +37,7 @@ Es un niño de 13 años de la comunidad igbo, ignorante del mundo moderno, imbui
 
 A su llegada a la casa dentro del campus universitario no sale de su asombro por la arquitectura de la universidad, de las casas las calles, los setos podados. Le asombra también lo amplio de la casa del profesor, la decoración, los libros diseminados por la sala, y sobre todo la cocina con una fresquera (nevera) donde no se dañaba la comida y la abundancia de los alimentos que tenía.
 
-Su familia se encuentra en Opi, el lugar de donde proviene su padre, su madre sus hermanos y la nueva concubina. Tuvo que dejar la escuela para ayudar a su padre en los cultivos y de su madre aprendió a cocinar solo con verla.
+![](/assets/img/ugwu-de-medio-sol-amarillo.png){:width="300" style="float: left"}Su familia se encuentra en Opi, el lugar de donde proviene su padre, su madre sus hermanos y la nueva concubina. Tuvo que dejar la escuela para ayudar a su padre en los cultivos y de su madre aprendió a cocinar solo con verla.
 
 El profesor lo pone a estudiar en la escuela que está dentro de la universidad, donde demostrará su inteligencia y su habilidad de aprender rápido. Poco a poco se va acostumbrando y asimilando al entorno civilizado de lo que se da cuenta cuando en una oportunidad regresa a su hogar y ya no se sentía igual, percibía la comida insípida, o no estaba bien cocinada o muy hervida. Se siente dividido entre las costumbres de su pueblo, su deseo de mantenerlos cerca, pero continuar “viviendo en la casa del señor, con grifos, neveras y fogones. Su relación con el profesor y Olanna se vuelve fraternal al punto de que estos lo protejen al esconderlo para evitar ser obligado a ir a la guerra.
 
@@ -47,29 +47,17 @@ La guerra lo lleva a cometer una violación que lo dejará marcado e impactado p
 
 Es un personaje dinámico, intuitivo, comprensivo, va evolucionando y madurando. Es resiliente.
 
-
-
 **Richard**
-
-
 
 Periodista británico que decide ir a trabajar y vivir en Nigeria, siempre busca la manera de congeniar con los nigerianos. Es alto, delgado, de ojos azules. Es muy tímido, algo indeciso, y se sentía fuera de lugar. Tiende a sentirse inseguro de sí mismo sobre todo ante los que denotan más determinación que él. Tuvo una infancia infeliz, es huérfano a temprana edad y su tía lo sobreprotege.
 
- 
-
 Toma una beca de la Universidad de Nsukka y se residencia en la parte reservada a investigadores y comienza a materializar su proyecto de escribir un libro sobre las ánforas que fueron halladas en una excavación. Ese fue su inicio, lo abandona elaborando una lluvia de temáticas basadas en acontecimientos de la población y la guerra, lo que lo llevó a no cristalizar el proyecto del libro.
 
- 
-
 La decoración austera y la escasez de mobiliario eran de su agrado, le hacían sentir pertenencia. Se sentía halagado por la atención de Olanna, ella lo trató con educación, le consiguió jardinero y criado. Fue aceptado por los amigos de Odenigbo y asistía a sus reuniones, admiraba la actitud de excentricidad  y seguridad en sí mismo. Se siente atraído por Olanna.
-
- 
 
 Su primera relación es con Susan, británica que lo aloja en su casa y lo hace su amante. En ese tiempo de convivencia pasa parte del tiempo haciendo ver que escribe, pero solo teclea con la máquina de escribir. No consolida su idea del libro y se engaña a sí mismo y a Susana. 
 
 Se enamora de Kainene y se hacen pareja. Su primera impresión está prejuiciada aunque queda impresionado. La primera vez que intenta tener relaciones sexuales  sufre de disfunción eréctil, no confía en su cuerpo para complacer a Kainene. Con el tiempo esta relación se consolida sobre todo porque lo hacía sentir “que pertenecía a algún lugar”. 
-
- 
 
 Aunque hubo un encuentro sexual con Olanna, fue  único y sin expectativas de continuar en el futuro, no se rompe el vínculo, pasa por etapas de perdón y aceptación de los hechos. 
 
