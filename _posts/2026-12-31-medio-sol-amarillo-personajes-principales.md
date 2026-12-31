@@ -49,7 +49,7 @@ Es un personaje dinámico, intuitivo, comprensivo, va evolucionando y madurando.
 
 **Richard**
 
-Periodista británico que decide ir a trabajar y vivir en Nigeria, siempre busca la manera de congeniar con los nigerianos. Es alto, delgado, de ojos azules. Es muy tímido, algo indeciso, y se sentía fuera de lugar. Tiende a sentirse inseguro de sí mismo sobre todo ante los que denotan más determinación que él. Tuvo una infancia infeliz, es huérfano a temprana edad y su tía lo sobreprotege.
+![](/assets/img/richard-de-miedio-sol-amarillo.png){:width="300" style="float: left"}Periodista británico que decide ir a trabajar y vivir en Nigeria, siempre busca la manera de congeniar con los nigerianos. Es alto, delgado, de ojos azules. Es muy tímido, algo indeciso, y se sentía fuera de lugar. Tiende a sentirse inseguro de sí mismo sobre todo ante los que denotan más determinación que él. Tuvo una infancia infeliz, es huérfano a temprana edad y su tía lo sobreprotege.
 
 Toma una beca de la Universidad de Nsukka y se residencia en la parte reservada a investigadores y comienza a materializar su proyecto de escribir un libro sobre las ánforas que fueron halladas en una excavación. Ese fue su inicio, lo abandona elaborando una lluvia de temáticas basadas en acontecimientos de la población y la guerra, lo que lo llevó a no cristalizar el proyecto del libro.
 
